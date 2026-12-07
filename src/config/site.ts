@@ -15,11 +15,11 @@ export const LOCALE_META: Record<Locale, { tag: string; ogLocale: string; name: 
 }
 
 export const site = {
-  keyword: 'Neon Shuffle',
-  brandName: 'Neon Shuffle AI',
-  logoMark: 'NS',
-  domain: 'example.com',
-  supportEmail: 'support@example.com',
+  keyword: 'Huss Huss Huss',
+  brandName: 'Huss Huss Huss AI',
+  logoMark: 'HH',
+  domain: 'dancegenai.com',
+  supportEmail: 'support@dancegenai.com',
   // 社媒平台名称（用于 “Viral on TikTok” 之类标签）
   trendPlatform: 'TikTok',
   ogImage: '/og.png',
@@ -38,7 +38,7 @@ export const site = {
   styles: [
     {
       // 写入 generations.template_id，发布后不要改
-      id: 'neon-shuffle-v1',
+      id: 'huss-huss-huss-v1',
       // 双人风格（可选三项，都不写 = 单人照、用 VIDEO_PROVIDER、用全站 durations）：
       //   photos: 2        要两张照片，第 1 张 = 源视频里站左边的人，第 2 张 = 右边的人。需要支持多图的服务商，目前只有 nanoapi，所以必须同时写 provider: 'nanoapi'
       //   provider: '...'  这个风格固定走某个服务商（'fal' | 'yir' | 'nanoapi'），覆盖 VIDEO_PROVIDER；用到的服务商密钥也要配齐（config-health 会检查）
@@ -46,7 +46,7 @@ export const site = {
       //                    id 写入 generations.duration_id，全站（含 durations 和所有风格）不能重复，发布后不要改
       // 下面的 sources 和 music 的键 = 这个风格实际用的时长档位 id（有 durations 时是它自己的 id）
       // 键 = durations[].id，每个档位都要有
-      sources: { short: 'neon-shuffle-v1-6s.mp4', medium: 'neon-shuffle-v1-12s.mp4', full: 'neon-shuffle-v1-18s.mp4' },
+      sources: { short: 'huss-huss-huss-v1-6s.mp4', medium: 'huss-huss-huss-v1-12s.mp4', full: 'huss-huss-huss-v1-18s.mp4' },
       // 这种风格的 prompt，覆盖 video.yir.prompt 和 video.nanoapi.prompt；null = 用默认
       prompt: null as string | null,
       // yir 两步走（可选）：先用图片模型把照片里的人合成进源视频首帧，再拿合成图做动作参考，成片保留源视频的场景。
@@ -134,7 +134,7 @@ export const site = {
   packages: [
     { id: 'starter', credits: 20, priceCents: 990, currency: 'USD' },
     { id: 'party', credits: 60, priceCents: 1990, currency: 'USD', highlight: true },
-    { id: 'squad', credits: 100, priceCents: 2990, currency: 'USD' },
+    { id: 'squad', credits: 150, priceCents: 3990, currency: 'USD' },
   ],
 
   // 订阅：按月或按年自动续费，每月发 credits 积分，当期结束时作废（不累积）；年付一次收一年的钱，积分按月发放。
@@ -210,16 +210,16 @@ export const site = {
   // 文章正文的 faq 可选（content 的 articles[key].faq）：有就在正文后渲染折叠问答并输出 FAQPage 结构化数据
   // 段落的 table 可选（sections[i].table，{ head, rows }）：渲染在该段文字之后，第一列作行标题，适合对比表和规格表；窄屏横向滚动
   articles: [
-    { key: 'trend', slug: 'neon-shuffle-ai-trend', publishedAt: '2026-10-20', updatedAt: '2026-10-20', cover: '/guides/neon-shuffle-ai-trend.jpg' },
-    { key: 'howTo', slug: 'how-to-make-neon-shuffle-ai-video', publishedAt: '2026-10-20', updatedAt: '2026-10-20', style: 'neon-shuffle-v1', landing: true },
+    { key: 'trend', slug: 'huss-huss-huss-ai-trend', publishedAt: '2026-12-07', updatedAt: '2026-12-07', cover: '/guides/neon-shuffle-ai-trend.jpg' },
+    { key: 'howTo', slug: 'how-to-make-huss-huss-huss-ai-video', publishedAt: '2026-12-07', updatedAt: '2026-12-07', style: 'huss-huss-huss-v1', landing: true },
   ],
 
   seo: {
     // 长尾词：不输出 meta keywords（Google 不用），由 npm run seo:check 检查首页正文是否覆盖
-    secondaryKeywords: ['Neon Shuffle AI', 'Neon Shuffle video', 'Neon Shuffle trend', 'AI dance video'],
+    secondaryKeywords: ['Huss Huss Huss AI', 'Huss Huss Huss video', 'Huss Huss Huss trend', 'AI dance video', 'Huss Huss Huss dance'],
     // 首次上线日期与站点页面（首页、价格、法律页等）最近一次内容更新日期：首页视频 uploadDate、sitemap lastmod。文章用各自的日期
-    publishedAt: '2026-10-20',
-    updatedAt: '2026-10-20',
+    publishedAt: '2026-12-07',
+    updatedAt: '2026-12-07',
     // Search Console / Bing Webmaster 选“HTML 标记”验证时填 content 值；用 DNS 验证则留空
     googleVerification: '',
     bingVerification: '',

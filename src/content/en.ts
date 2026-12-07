@@ -41,7 +41,7 @@ export function en(s: S) {
   const uploadMb = Math.round(s.upload.maxBytes / 1024 / 1024)
   // 每种风格的展示名和一句话介绍；site.styles 加风格时这里补一项（缺了 typecheck 报错），zh.ts 同
   const styles: Record<StyleId, StyleCopy> = {
-    'neon-shuffle-v1': { name: k, tagline: 'The original routine, beat for beat.' },
+    'huss-huss-huss-v1': { name: k, tagline: 'The original routine, beat for beat.' },
   }
   return {
     styles,
@@ -92,7 +92,7 @@ export function en(s: S) {
       original: 'Original',
       aiVersion: 'AI version',
       chips: ['Same choreography', 'Same framing', 'You as the lead'],
-      creditNote: 'Sample clips are placeholders made for this demo.',
+      creditNote: 'Try your first short Huss Huss Huss render without signing in. Further renders use Google sign-in and credits.',
     },
     generator: {
       // 只给读屏用（sr-only），不放关键词，避免隐藏文字堆词
@@ -113,7 +113,7 @@ export function en(s: S) {
       full: 'full',
       creditsLabel: (n: number) => `${n} credits`,
       consent: 'This photo is of me, or I have permission from the person in it. They are 18 or older and not a celebrity or public figure.',
-      ctaSignUp: 'Sign up free and start',
+      ctaSignUp: 'Try once free',
       ctaGenerate: (n: number) => `Generate video · ${n} credits`,
       ctaBuy: 'Get credits to generate',
       ctaBuyPack: (credits: number, price: string) => `Get ${credits} credits · ${price}`,
@@ -132,7 +132,7 @@ export function en(s: S) {
       makeAnother: 'Make another',
       aiNotice: 'This video is AI-generated. Keep the label and say it is AI when you share it.',
       expiresOn: (date: string) => `Download it before ${date}. Videos are deleted automatically after that.`,
-      draftKept: 'Your photo and choices are kept while you sign in.',
+      draftKept: 'Your first render is free without an account. After that, sign in with Google to buy credits and continue.',
       guestPrice: (credits: number, price: string) => `This video uses ${credits} credits · packs from ${price}`,
       phoneOpen: 'Photo on your phone? Scan to upload',
       phoneTitle: 'Upload from your phone',
@@ -354,7 +354,7 @@ export function en(s: S) {
     },
     signIn: {
       title: `Sign in to ${b}`,
-      body: 'Use your Google account. New here? An account is created automatically.',
+      body: 'Your first short render is free without an account. Sign in with Google afterward to buy credits and make more videos.',
       google: 'Continue with Google',
       devTitle: 'Developer login (local only)',
       devEmail: 'Email',
@@ -741,7 +741,7 @@ export function en(s: S) {
       howTo: {
         title: `How to make a ${k} AI video`,
         description: `A step-by-step guide to making your own ${k} video from a single photo.`,
-        intro: `You can create your own ${k} video in about five minutes. Here is the full process and a few tips for the best result.`,
+        intro: `You can create your own ${k} video in a few simple steps. Here is the full process and a few tips for the best result.`,
         sections: [
           { h: '1. Pick the right photo', p: ['Choose a recent, sharp photo of one person looking at the camera. Even daylight works best. Avoid sunglasses, hats that cover the face and beauty filters.'] },
           {
