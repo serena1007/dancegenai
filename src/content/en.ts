@@ -132,7 +132,7 @@ export function en(s: S) {
       makeAnother: 'Make another',
       aiNotice: 'This video is AI-generated. Keep the label and say it is AI when you share it.',
       expiresOn: (date: string) => `Download it before ${date}. Videos are deleted automatically after that.`,
-      draftKept: 'Your first render is free without an account. After that, sign in with Google to buy credits and continue.',
+      draftKept: 'Sign in with Google to receive your trial credits. Further renders use credits from your balance.',
       guestPrice: (credits: number, price: string) => `This video uses ${credits} credits · packs from ${price}`,
       phoneOpen: 'Photo on your phone? Scan to upload',
       phoneTitle: 'Upload from your phone',
@@ -354,7 +354,7 @@ export function en(s: S) {
     },
     signIn: {
       title: `Sign in to ${b}`,
-      body: 'Your first short render is free without an account. Sign in with Google afterward to buy credits and make more videos.',
+      body: 'Sign in with Google to receive trial credits. Further renders use credits from your balance.',
       google: 'Continue with Google',
       devTitle: 'Developer login (local only)',
       devEmail: 'Email',
@@ -638,7 +638,7 @@ export function en(s: S) {
       account_conflict: `This email is linked to a different Google account. Sign in with that account, or email ${s.supportEmail} for help.`,
     } as Record<string, string>,
     legal: {
-      updated: '2026-10-21',
+      updated: '2026-12-06',
       privacy: {
         title: 'Privacy Policy',
         sections: [
@@ -746,7 +746,7 @@ export function en(s: S) {
           { h: '1. Pick the right photo', p: ['Choose a recent, sharp photo of one person looking at the camera. Even daylight works best. Avoid sunglasses, hats that cover the face and beauty filters.'] },
           {
             h: '2. Upload and choose a length',
-            p: ['Sign in, drop the photo into the generator and pick a length. Shorter clips render faster and cost fewer credits; the full version follows the complete routine.'],
+            p: ['Sign in with Google to receive trial credits, then drop the photo into the generator and pick a length. Shorter clips render faster and cost fewer credits; the full version follows the complete routine.'],
             table: { head: ['Length', 'Credits'], rows: s.durations.map((d) => [`${d.seconds} seconds`, String(d.credits)]) },
           },
           { h: '3. Confirm consent and generate', p: ['Tick the consent box to confirm the photo is yours or that you have permission, then start the render. You can leave the page while it works.'] },

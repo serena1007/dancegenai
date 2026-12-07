@@ -110,7 +110,7 @@ export function zh(s: S): Content {
       makeAnother: '再做一个',
       aiNotice: '本视频由 AI 生成。分享时请保留标识，并注明是 AI 生成。',
       expiresOn: (date: string) => `请在 ${date} 前下载，之后视频会被自动删除。`,
-      draftKept: '首次生成无需登录；之后请用 Google 登录并购买积分继续生成。',
+      draftKept: '请先用 Google 登录领取试用积分；之后使用账户积分继续生成。',
       guestPrice: (credits: number, price: string) => `这个视频需要 ${credits} 积分 · 积分包 ${price} 起`,
       phoneOpen: '照片在手机里？扫码上传',
       phoneTitle: '用手机上传',
@@ -316,7 +316,7 @@ export function zh(s: S): Content {
     },
     signIn: {
       title: `登录 ${b}`,
-      body: '首次短片试用无需登录；之后请使用 Google 登录并购买积分继续生成。',
+      body: '请先用 Google 登录领取试用积分；之后使用账户积分继续生成。',
       google: '使用 Google 继续',
       devTitle: '开发者登录（仅本地）',
       devEmail: '邮箱',
@@ -703,7 +703,7 @@ export function zh(s: S): Content {
           { h: '1. 选一张合适的照片', p: ['选近期拍摄、清晰、单人且正视镜头的照片，自然光最佳。避免墨镜、遮脸的帽子和美颜滤镜。'] },
           {
             h: '2. 上传并选择时长',
-            p: ['首次短片试用无需登录；之后请用 Google 登录并购买积分。照片拖进生成器后选择时长，短片生成更快、积分更少。'],
+            p: ['用 Google 登录并领取试用积分，然后把照片拖进生成器并选择时长。短片生成更快、积分更少。'],
             table: { head: ['时长', '积分'], rows: s.durations.map((d) => [`${d.seconds} 秒`, String(d.credits)]) },
           },
           { h: '3. 确认授权并生成', p: ['勾选授权确认，表明照片是你本人或已获许可，然后开始生成。生成期间可以离开页面。'] },
