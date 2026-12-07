@@ -47,12 +47,12 @@ export function en(s: S) {
     styles,
     meta: {
       // 首页 title 不加品牌后缀：品牌通常已含关键词，控制在 60 字符内（seo:check 会校验）
-      homeTitle: `${k} AI Video Generator from One Photo`,
-      homeDescription: `Upload one photo and get your own ${k} video in minutes. Same choreography, same framing, starring you. ${subs ? 'Buy credits once or subscribe monthly.' : 'Pay per video with credits that never expire.'}`,
+      homeTitle: `${k} Dance AI Video Generator from One Photo`,
+      homeDescription: `Make a ${k} dance AI video from one photo. Vertical framing, original motion and a ready-to-share MP4.`,
       pricingTitle: `Pricing – ${b}`,
       pricingDescription: subs
-        ? `Credit packs and monthly or yearly plans for ${k} AI videos. Pack credits never expire, cancel a plan anytime, failed renders are refunded automatically.`
-        : `Simple credit packs for ${k} AI videos. Pay once, credits never expire, failed renders are refunded automatically.`,
+        ? `Credit packs and plans for ${k} dance AI videos. Credits never expire; failed renders are refunded.`
+        : `Simple credit packs for ${k} dance AI videos. Credits never expire; failed renders are refunded.`,
       contactTitle: `Contact – ${b}`,
       contactDescription: `Questions about billing, refunds, a failed render or partnerships? Reach the ${b} team, we usually reply within one business day.`,
       signInTitle: `Sign in – ${b}`,
@@ -86,7 +86,7 @@ export function en(s: S) {
       menu: 'Menu',
     },
     hero: {
-      title: `${k} AI Video Generator`,
+      title: `${k} Dance AI Video Generator`,
       subtitle: `Turn a single selfie into your own take on the ${k} clip. We keep the choreography, timing and framing of the original and cast you as the lead.`,
       badge: `Trending on ${s.trendPlatform}`,
       original: 'Original',
@@ -191,11 +191,11 @@ export function en(s: S) {
       cta: 'Start with your photo',
       guide: 'Read the step-by-step guide',
     },
-    whatIs: {
+      whatIs: {
       eyebrow: 'About the trend',
       title: `What is ${k}?`,
       paragraphs: [
-        `${k} is a short vertical clip that people re-create with their own face and style. The routine is quick, the beat is easy to recognise and the camera stays on a single performer, so every new version instantly reads as part of the trend.`,
+        `${k} is a short vertical dance clip that people re-create with their own face and style. The routine is quick, the beat is easy to recognise and the camera stays on a single performer, so every new version instantly reads as part of the trend.`,
         `${b} is an AI dance video generator built around that one clip. Instead of learning the steps and filming, you upload a single photo and the model renders you performing the original routine with the same timing and framing.`,
       ],
       guide: `Read the full ${k} trend guide`,
